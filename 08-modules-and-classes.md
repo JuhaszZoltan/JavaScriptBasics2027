@@ -134,7 +134,7 @@ A fájl utolsó sora még egy `render();`, hogy a dobogó az oldal megnyitásako
 |---|---|
 | Felveszel négy rekordot. | A dobogón mindig a három legjobb látszik. |
 | Üres névvel próbálod. | Az oldalon nem történik semmi, a konzolban piros hiba: „A név nem lehet üres.” A következő fejezetben ebből üzenet lesz. |
-| Dupla kattintással, `file:///` címről nyitod meg. | Üres oldal, a konzolban CORS-hiba. |
+| Dupla kattintással, `file:///` címről nyitod meg. | A cím és az űrlap látszik, de a gomb nem vesz fel rekordot. A konzolban CORS-hiba. |
 
 > **Jó tudni: ami az osztály mögött van**
 >

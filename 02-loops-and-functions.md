@@ -39,7 +39,7 @@ Maradt 100 Ft.
 > **Új elem: ciklusok**
 >
 > - `for (let i = 0; i < n; i++)`: ha a sorszám is kell.
-> - `for (const x of lista)`: egy lista elemein megy végig. Ezt használod a legtöbbször.
+> - `for (const x of lista)`: egy lista elemein megy végig. Ezt használod a legtöbbször. Szövegen is működik, ott betűnként.
 > - `while (feltétel)`: amíg igaz. `do { … } while (feltétel)`: legalább egyszer lefut.
 > - `break`: kilép a ciklusból, `continue`: a következő körre ugrik.
 >

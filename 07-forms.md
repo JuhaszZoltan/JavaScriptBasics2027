@@ -284,7 +284,7 @@ emailInput.addEventListener("input", () => {
 });
 ```
 
-Üres szöveggel jelzed, hogy nincs hiba. A mező innentől a `checkValidity()` szerint is hibás, amíg a szöveg nem üres.
+Üres szöveggel jelzed, hogy nincs hiba. A mező innentől a `checkValidity()` szerint is hibás, amíg a szöveg nem üres. A `novalidate` miatt viszont a böngésző nem mutatja meg a szöveget: az `emailInput.validationMessage` adja vissza, és neked kell kiírnod.
 
 **Ellenőrizd:**
 

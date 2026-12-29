@@ -60,6 +60,8 @@ A színek csak a 12.1. rész után lesznek a helyükön, mert a változókat ott
 }
 ```
 
+Mindkettő a `.records li:hover` szabály **elé** kerüljön. A `:nth-child(odd)` és a `:hover` egyforma erős, ezért a későbbi győz: fordított sorrendben a csíkos sorok nem világosodnának ki az egér alatt.
+
 > **Új elem: szerkezeti és attribútumszelektorok**
 >
 > | Szelektor | Kire hat? |

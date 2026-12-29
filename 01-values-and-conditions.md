@@ -9,7 +9,7 @@
 
 Az első négy fejezetben nem lesz weboldal: a nyelvet tanulod, a konzolban.
 
-**Így próbáld ki a példákat:** hozz létre egy oldalt egy `<script src="script.js" defer></script>` sorral, a kódot írd a `script.js`-be, és nézd a konzolt (**F12**). Rövid próbához a konzolba is gépelhetsz. A kódok alatt az látható, ami a konzolban megjelenik; a tömböket és az objektumokat a te böngésződ kicsit másképp, lenyithatóan rajzolja.
+**Így próbáld ki a példákat:** hozz létre egy oldalt egy `<script src="script.js" defer></script>` sorral, a kódot írd a `script.js`-be, és nézd a konzolt (**F12**). Rövid próbához a konzolba is gépelhetsz. Két egyforma nevű `const` egy fájlban hiba, és ilyenkor semmi nem fut le: ha egy név újra előkerül, kezdj üres fájllal. A kódok alatt az látható, ami a konzolban megjelenik; a tömböket és az objektumokat a te böngésződ kicsit másképp, lenyithatóan rajzolja.
 
 ## 1.1. Változók és típusok
 
@@ -80,6 +80,8 @@ Zsófi eredménye: 31400 pont, ami 157 zseton.
 > **Új elem: sablonszöveg (template literal)**
 >
 > A `` ` `` jelek (backtick) közé írt szövegben a `${…}` helyére a kifejezés értéke kerül, és több soros is lehet. Magyar billentyűzeten: **AltGr+7**, sok gépen utána szóköz. Felváltja a `"…" + változó + "…"` összefűzést.
+
+A `split` eredménye tömb, erről a 3. fejezetben lesz szó.
 
 Ha szöveget olvasol be, például egy űrlapmezőből, az akkor is szöveg, ha szám van benne:
 

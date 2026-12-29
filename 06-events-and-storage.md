@@ -114,7 +114,7 @@ A teljes program: [`samples/ch06/script.js`](samples/ch06/script.js).
 > clearTimeout(timer);
 > ```
 >
-> A `setTimeout` egyszer futtatja le a függvényt, ennyi ezredmásodperc múlva, a `setInterval` ismételten. A `clearTimeout`, `clearInterval` leállítja. Tipikus használata: a keresés csak akkor induljon, ha a látogató 300 ezredmásodperce nem ütött le billentyűt. Minden leütésnél leállítod az előző időzítőt, és újat indítasz.
+> A `setTimeout` egyszer futtatja le a függvényt, ennyi ezredmásodperc múlva, a `setInterval` ismételten. A `clearTimeout`, `clearInterval` leállítja. Tipikus használata: a keresés csak akkor induljon, ha a látogató 300 ezredmásodperce nem ütött le billentyűt. Minden leütésnél leállítod az előző időzítőt, és újat indítasz. A fenti példa csak az írásmódot mutatja: a rögtön leállított időzítő soha nem jár le.
 
 ## Kapott program
 
@@ -143,7 +143,7 @@ setup();
 
 1. A gombbal és az **Enter**rel is felvehető új tétel, üres szöveg nem.
 2. A szövegre kattintva áthúzza, újra rákattintva visszaállítja.
-3. A lista frissítés után is megmarad.
+3. Minden tétel végén „Törlés” gomb van. A lista frissítés után is megmarad.
 4. A kattintásokat egyetlen eseménykezelő figyeli, a listán.
 5. Ha minden kész, ez álljon alul: „Minden kész. Gyanús.”
 
@@ -155,7 +155,7 @@ setup();
 
 1. A képek neve és címe egy tömbben van. Az `alt` is változik, nem csak a kép.
 2. Az utolsó után az első jön, az első előtt az utolsó. A maradékos osztással elég egyetlen sor.
-3. A bal és a jobb nyíl billentyűvel is léptethető (`ArrowLeft`, `ArrowRight`).
+3. A bal és a jobb nyíl billentyűvel is léptethető (`ArrowLeft`, `ArrowRight`). A billentyűt az egész oldalon figyeld: `document.addEventListener("keydown", …)`.
 
 ### 6/3. Mi volt ebédre? ★★★
 

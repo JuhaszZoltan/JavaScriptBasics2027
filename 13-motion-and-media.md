@@ -139,7 +139,7 @@ A mozgás van, akit zavar, sőt rosszul is lehet tőle. Ők a rendszerükben ké
 | Mit csinálsz? | Mi az elvárt eredmény? |
 |---|---|
 | Végigviszed az egeret a listán. | A sorok lágyan kicsúsznak, és vissza. |
-| A **Tab**ot nyomod. | Narancs körvonal jelzi, hol jársz. |
+| A **Tab**ot nyomod. | Amikor a gombra érsz, narancs körvonal jelzi. A linken a böngésző saját körvonala látszik. |
 | A `:root`-ban átírod a `--gold` értékét. | A cím, a csillag, a gomb és az érme is más színű lesz. |
 
 ## 13.3. Hang, videó, beágyazás
@@ -152,6 +152,7 @@ A mozgás van, akit zavar, sőt rosszul is lehet tőle. Ők a rendszerükben ké
 
 > **Új elem: média**
 >
+> - `src`: a videót, a hangot, a képet a sajátodra cseréld.
 > - `controls`: megjelennek a lejátszó gombjai. `loop`: ismétli, `muted`: némán indul, `autoplay`: magától indul. Hanggal együtt a böngészők az utolsót letiltják, és igazuk van.
 > - `poster`: a kép, amely lejátszás előtt látszik.
 > - `<iframe>`: egy másik oldal a tiéden belül: térkép, YouTube-videó. A kódját a szolgáltató *Beágyazás* gombja adja meg. A `title` itt kötelezően illik: ebből tudja a képernyőolvasó, mi van benne.
