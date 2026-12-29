@@ -244,7 +244,7 @@ Mindhárom feladathoz fusson a gyakorló szerver.
 
 ### 11/1. Rekordkereső ★☆☆
 
-**Kapott fájl:** [`files/11-1-record-search`](files/11-1-record-search): `index.html`
+**Kapott fájl:** [`files/11-1-record-search`](files/11-1-record-search): [`index.html`](files/11-1-record-search/index.html)
 
 ![Kereső „Labi 8” szöveggel, alatta: 2 találat, két név pontszámmal](img/t11-1.png)
 
@@ -255,7 +255,7 @@ Mindhárom feladathoz fusson a gyakorló szerver.
 
 ### 11/2. Kijelző a bejárat fölött ★★☆
 
-**Kapott fájl:** [`files/11-2-podium-display`](files/11-2-podium-display): `index.html`
+**Kapott fájl:** [`files/11-2-podium-display`](files/11-2-podium-display): [`index.html`](files/11-2-podium-display/index.html)
 
 ![Sötét háttéren a dobogó három neve nagy betűkkel, alatta: Frissítve](img/t11-2.png)
 
@@ -266,7 +266,7 @@ Mindhárom feladathoz fusson a gyakorló szerver.
 
 ### 11/3. Pontszám javítása ★★★
 
-**Kapott fájl:** [`files/11-3-record-editor`](files/11-3-record-editor): `index.html`
+**Kapott fájl:** [`files/11-3-record-editor`](files/11-3-record-editor): [`index.html`](files/11-3-record-editor/index.html)
 
 ![Betöltött rekord szerkesztése, a −5 pontra a szerver üzenete: A pontszám pozitív egész szám legyen](img/t11-3.png)
 

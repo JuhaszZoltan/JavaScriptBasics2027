@@ -137,7 +137,7 @@ setup();
 
 ### 6/1. Teendők ★★☆
 
-**Kapott fájl:** [`files/06-1-todo-list`](files/06-1-todo-list): `index.html`
+**Kapott fájl:** [`files/06-1-todo-list`](files/06-1-todo-list): [`index.html`](files/06-1-todo-list/index.html)
 
 ![Teendőlista: három tétel, a második áthúzva, alatta: Hátravan: 2](img/t06-1.png)
 
@@ -149,7 +149,7 @@ setup();
 
 ### 6/2. Képnézegető ★☆☆
 
-**Kapott fájlok:** [`files/06-2-picture-viewer`](files/06-2-picture-viewer): `index.html`, `images` mappa
+**Kapott fájlok:** [`files/06-2-picture-viewer`](files/06-2-picture-viewer): [`index.html`](files/06-2-picture-viewer/index.html), [`images`](files/06-2-picture-viewer/images) mappa
 
 ![Egy tó képe, alatta az Előző és a Következő gomb, középen: 4 / 5](img/t06-2.png)
 
@@ -161,7 +161,7 @@ setup();
 
 Memóriajáték négy pár étellel.
 
-**Kapott fájlok:** [`files/06-3-memory-game`](files/06-3-memory-game): `index.html`, `style.css`, `images` mappa
+**Kapott fájlok:** [`files/06-3-memory-game`](files/06-3-memory-game): [`index.html`](files/06-3-memory-game/index.html), [`style.css`](files/06-3-memory-game/style.css), [`images`](files/06-3-memory-game/images) mappa
 
 ![Nyolc lap, közülük három felfordítva, fölöttük: 1 próbálkozás](img/t06-3.png)
 

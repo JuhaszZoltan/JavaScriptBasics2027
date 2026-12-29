@@ -348,7 +348,7 @@ Az iskolaújság űrlapja teljes egészében a te munkád, a HTML is.
 
 ### 7/2. Bábszínház ★★☆
 
-**Kapott fájl:** [`files/07-2-ticket-order`](files/07-2-ticket-order): `index.html`
+**Kapott fájl:** [`files/07-2-ticket-order`](files/07-2-ticket-order): [`index.html`](files/07-2-ticket-order/index.html)
 
 ![Jegyrendelés: Hamlet, zoknikkal, 12 jegy elöl, kukoricával, fizetendő 32 220 Ft](img/t07-2.png)
 

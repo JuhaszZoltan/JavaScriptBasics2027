@@ -6,7 +6,7 @@ Az [alapjegyzet](https://github.com/JuhaszZoltan/WebBasics2027) folytatása, és
 
 ![A rekordtábla](img/ch05.png)
 
-**Verzió:** 0.13.0 (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** 0.13.1 (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 Legfrissebb verzió: https://github.com/JuhaszZoltan/JavaScriptBasics2027/releases/latest
 

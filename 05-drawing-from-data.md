@@ -214,7 +214,7 @@ Gondold végig, aztán futtasd le. A harmadik sor sokakat meglep.
 
 ### 5/1. Mit nézzünk ma? ★★☆
 
-**Kapott fájlok:** [`files/05-1-film-list`](files/05-1-film-list): `index.html`, `data.js`
+**Kapott fájlok:** [`files/05-1-film-list`](files/05-1-film-list): [`index.html`](files/05-1-film-list/index.html), [`data.js`](files/05-1-film-list/data.js)
 
 ![Négy filmkártya értékelés szerint csökkenő sorrendben, a két legjobb zöld kerettel](img/t05-1.png)
 
@@ -226,7 +226,7 @@ Gondold végig, aztán futtasd le. A harmadik sor sokakat meglep.
 
 ### 5/2. Tartalomjegyzék magától ★★☆
 
-**Kapott fájl:** [`files/05-2-reading-time`](files/05-2-reading-time): `index.html`
+**Kapott fájl:** [`files/05-2-reading-time`](files/05-2-reading-time): [`index.html`](files/05-2-reading-time/index.html)
 
 ![Cikk a cím alatt szószámmal és olvasási idővel, alatta kattintható tartalomjegyzék](img/t05-2.png)
 

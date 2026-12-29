@@ -184,7 +184,7 @@ console.log(ranking.join("\n"));
 
 ### 3/1. Könyvespolc ★★☆
 
-**Kapott fájl:** [`files/03-1-library`](files/03-1-library): `data.js`, benne a `books` tömbbel. Az oldaladba a `script.js` **elé** tedd be ezt is, ugyanolyan `<script>` sorral.
+**Kapott fájl:** [`files/03-1-library`](files/03-1-library): [`data.js`](files/03-1-library/data.js), benne a `books` tömbbel. Az oldaladba a `script.js` **elé** tedd be ezt is, ugyanolyan `<script>` sorral.
 
 ```text
 Könyvek száma: 6

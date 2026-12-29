@@ -126,7 +126,7 @@ Hány elem lesz piros, és melyik?
 
 ### 12/1. Sakktábla ★★★
 
-**Kapott fájl:** [`files/12-1-chessboard`](files/12-1-chessboard): `index.html`, benne 64 üres `div`
+**Kapott fájl:** [`files/12-1-chessboard`](files/12-1-chessboard): [`index.html`](files/12-1-chessboard/index.html), benne 64 üres `div`
 
 ![Sakktábla: nyolcszor nyolc mező, a bal felső világos](img/t12-1.png)
 
@@ -137,7 +137,7 @@ Hány elem lesz piros, és melyik?
 
 ### 12/2. Beszédes linkek ★★☆
 
-**Kapott fájlok:** [`files/12-2-link-marks`](files/12-2-link-marks): `index.html`, `script.js` (a gomb a `<html>` elemre teszi a `dark` osztályt)
+**Kapott fájlok:** [`files/12-2-link-marks`](files/12-2-link-marks): [`index.html`](files/12-2-link-marks/index.html), [`script.js`](files/12-2-link-marks/script.js) (a gomb a `<html>` elemre teszi a `dark` osztályt)
 
 ![Linklista: külső linknél nyíl, a PDF-eknél felirat, az e-mail előtt boríték](img/t12-2.png)
 

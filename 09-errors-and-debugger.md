@@ -143,7 +143,7 @@ A `console.log` jó barát, de van jobb: megállíthatod a programot, és körü
 
 A program szerzője szerint „tegnap még működött”. Négy hiba van benne.
 
-**Kapott fájlok:** [`files/09-1-tip-errors`](files/09-1-tip-errors): `index.html`, `script.js`
+**Kapott fájlok:** [`files/09-1-tip-errors`](files/09-1-tip-errors): [`index.html`](files/09-1-tip-errors/index.html), [`script.js`](files/09-1-tip-errors/script.js)
 
 ![Számla 4000 Ft, két ember, az eredmény fejenként 2200 Ft](img/t09-1.png)
 
@@ -154,7 +154,7 @@ A program szerzője szerint „tegnap még működött”. Négy hiba van benne.
 
 ### 9/2. Hiányos lista ★★☆
 
-**Kapott fájl:** [`files/09-2-line-reader`](files/09-2-line-reader): `script.js`
+**Kapott fájl:** [`files/09-2-line-reader`](files/09-2-line-reader): [`script.js`](files/09-2-line-reader/script.js)
 
 Az állatorvos listájában soronként egy állat van: név, faj, kor. Akadnak hibás sorok.
 

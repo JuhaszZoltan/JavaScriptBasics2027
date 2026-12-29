@@ -217,7 +217,7 @@ show();
 
 ### 10/1. Napi menü ★★☆
 
-**Kapott fájlok:** [`files/10-1-daily-menu`](files/10-1-daily-menu): `index.html`, `menu.json`
+**Kapott fájlok:** [`files/10-1-daily-menu`](files/10-1-daily-menu): [`index.html`](files/10-1-daily-menu/index.html), [`menu.json`](files/10-1-daily-menu/menu.json)
 
 ![Legördülő lista a keddi nappal, alatta: Húsmentes nap, gyümölcsleves, túrós csusza](img/t10-1.png)
 
@@ -228,7 +228,7 @@ show();
 
 ### 10/2. Közlekedési lámpa ★★☆
 
-**Kapott fájlok:** [`files/10-2-traffic-light`](files/10-2-traffic-light): `index.html`, `style.css`
+**Kapott fájlok:** [`files/10-2-traffic-light`](files/10-2-traffic-light): [`index.html`](files/10-2-traffic-light/index.html), [`style.css`](files/10-2-traffic-light/style.css)
 
 ![Jelzőlámpa zölden, alatta: Mehetsz! Még 3 másodperc](img/t10-2.png)
 

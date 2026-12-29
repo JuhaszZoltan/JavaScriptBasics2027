@@ -209,7 +209,7 @@ false
 
 ### 8/2. Kvíz három modulban ★★★
 
-**Kapott fájlok:** [`files/08-2-quiz-modules`](files/08-2-quiz-modules): `index.html`, `questions.js`
+**Kapott fájlok:** [`files/08-2-quiz-modules`](files/08-2-quiz-modules): [`index.html`](files/08-2-quiz-modules/index.html), [`questions.js`](files/08-2-quiz-modules/questions.js)
 
 ![Kvízkérdés három válaszgombbal, fölötte: 1. kérdés a 3-ból](img/t08-2.png)
 

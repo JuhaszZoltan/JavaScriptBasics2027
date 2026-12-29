@@ -203,7 +203,7 @@ Három töltésjelző egyetlen oldalon, kép és JavaScript nélkül.
 
 ### 13/2. Képtár ★★☆
 
-**Kapott fájlok:** [`files/13-2-gallery-zoom`](files/13-2-gallery-zoom): `index.html`, `images` mappa
+**Kapott fájlok:** [`files/13-2-gallery-zoom`](files/13-2-gallery-zoom): [`index.html`](files/13-2-gallery-zoom/index.html), [`images`](files/13-2-gallery-zoom/images) mappa
 
 ![Négy kép két oszlopban, a tó képe kinagyítva, alján beúszott felirattal](img/t13-2.png)
 
