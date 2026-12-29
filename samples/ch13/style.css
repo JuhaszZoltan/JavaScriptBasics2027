@@ -1,0 +1,137 @@
+/* A 13. fejezet végállapota: átmenet, animáció, keresőbarát fejléc */
+
+/* A változók egy helyen: itt cserélhető le minden szín */
+:root {
+  --dark: #1b1b3a;
+  --accent: #ff6b35;
+  --gold: #ffd166;
+  --speed: 0.25s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Színátmenet képfájl nélkül */
+body {
+  color: white;
+  background: linear-gradient(160deg, var(--dark), #7b2d8b);
+  min-height: 100vh;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1 {
+  color: var(--gold);
+  text-shadow: 3px 3px 0 var(--accent);
+}
+
+/* Csak az első betű */
+.intro::first-letter {
+  font-size: 2em;
+}
+
+.records {
+  list-style: none;
+  margin: 1.5rem 0;
+}
+
+/* Az átmenet az alapállapoton van, így visszafelé is lágy */
+.records li {
+  display: flex;
+  padding: 0.75rem 1rem;
+  transition: transform var(--speed), background-color var(--speed);
+}
+
+/* A pontszám a sor végére kerül */
+.records li > span {
+  margin-left: auto;
+}
+
+/* Minden páratlan sor */
+.records li:nth-child(odd) {
+  background-color: rgb(255 255 255 / 10%);
+}
+
+/* Az első helyezett */
+.records li:first-child {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* A csillag nincs a HTML-ben */
+.records li:first-child::before {
+  content: "★";
+  margin-right: 0.5rem;
+}
+
+/* A transform nem mozdítja el a szomszédokat */
+.records li:hover {
+  background-color: rgb(255 255 255 / 25%);
+  transform: translateX(8px);
+}
+
+a {
+  color: var(--gold);
+}
+
+/* Minden PDF-re mutató link után */
+a[href$=".pdf"]::after {
+  content: " (PDF)";
+}
+
+.button {
+  display: inline-block;
+  margin-right: 1rem;
+  padding: 0.5rem 1.5rem;
+  color: var(--dark);
+  background-color: var(--gold);
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform var(--speed);
+}
+
+.button:hover {
+  transform: scale(1.08) rotate(-2deg);
+}
+
+/* A billentyűzettel közlekedők így látják, hol járnak */
+.button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Egy teljes fordulat a függőleges tengely körül */
+@keyframes flip {
+  from {
+    transform: rotateY(0);
+  }
+
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+/* Érme kép nélkül: a két közeli százalék adja a peremet */
+.coin {
+  width: 60px;
+  height: 60px;
+  margin-top: 2rem;
+  background: radial-gradient(circle, var(--gold) 55%, var(--accent) 56%);
+  border-radius: 50%;
+  animation: flip 2s linear infinite;
+}
+
+/* Aki a rendszerében kevesebb mozgást kért, annak nem forog */
+@media (prefers-reduced-motion: reduce) {
+  .coin {
+    animation: none;
+  }
+}

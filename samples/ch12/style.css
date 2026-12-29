@@ -1,0 +1,93 @@
+/* A 12. fejezet végállapota: változók, szelektorok, álelemek */
+
+/* A változók egy helyen: itt cserélhető le minden szín */
+:root {
+  --dark: #1b1b3a;
+  --accent: #ff6b35;
+  --gold: #ffd166;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Háttérkép helyett színátmenet */
+body {
+  color: white;
+  background: linear-gradient(160deg, var(--dark), #7b2d8b);
+  min-height: 100vh;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1 {
+  color: var(--gold);
+  text-shadow: 3px 3px 0 var(--accent);
+}
+
+/* Csak az első betű */
+.intro::first-letter {
+  font-size: 2em;
+}
+
+.records {
+  list-style: none;
+  margin: 1.5rem 0;
+}
+
+.records li {
+  display: flex;
+  padding: 0.75rem 1rem;
+}
+
+/* A pontszám a sor végére kerül */
+.records li > span {
+  margin-left: auto;
+}
+
+/* Minden páratlan sor */
+.records li:nth-child(odd) {
+  background-color: rgb(255 255 255 / 10%);
+}
+
+/* Az első helyezett */
+.records li:first-child {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* A csillag nincs a HTML-ben */
+.records li:first-child::before {
+  content: "★";
+  margin-right: 0.5rem;
+}
+
+.records li:hover {
+  background-color: rgb(255 255 255 / 25%);
+}
+
+a {
+  color: var(--gold);
+}
+
+/* Minden PDF-re mutató link után */
+a[href$=".pdf"]::after {
+  content: " (PDF)";
+}
+
+.button {
+  display: inline-block;
+  margin-right: 1rem;
+  padding: 0.5rem 1.5rem;
+  color: var(--dark);
+  background-color: var(--gold);
+  border-radius: 999px;
+  text-decoration: none;
+}

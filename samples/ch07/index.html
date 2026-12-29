@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- A 7. fejezet végállapota: nevezési lap -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nevezés – Pixelpince</title>
+  <link rel="icon" href="images/logo.png">
+  <!-- A Bootstrap stíluslapja; az integrity a fájl ujjlenyomata -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- A program az oldal beolvasása után indul -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container py-4">
+    <h1>Nevezés a szombati bajnokságra</h1>
+
+    <!-- novalidate: a böngésző buborékjai helyett a Bootstrap hibaszövegei látszanak -->
+    <form id="entry-form" novalidate>
+      <!-- Címke, mező, hibaszöveg: a for és az id összetartozik, küldéskor a name számít -->
+      <div class="mb-3">
+        <label for="name" class="form-label">Név</label>
+        <input type="text" id="name" name="name" class="form-control" required minlength="2" maxlength="40"
+          autocomplete="name">
+        <div class="invalid-feedback">A név 2–40 karakter legyen.</div>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">E-mail</label>
+        <input type="email" id="email" name="email" class="form-control" required autocomplete="email"
+          placeholder="anna@email.example">
+        <div class="invalid-feedback">Írj be egy érvényes e-mail-címet.</div>
+      </div>
+
+      <!-- Az életkor és a tagsági kód egy sorban -->
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label for="age" class="form-label">Életkor</label>
+          <input type="number" id="age" name="age" class="form-control" required min="8" max="99">
+          <div class="invalid-feedback">8 és 99 év között lehet nevezni.</div>
+        </div>
+        <div class="col-md-6 mb-3">
+          <label for="code" class="form-label">Tagsági kód (ha van)</label>
+          <input type="text" id="code" name="code" class="form-control" pattern="PP-[0-9]{4}"
+            aria-describedby="code-help">
+          <div id="code-help" class="form-text">Például: PP-0042</div>
+          <div class="invalid-feedback">A kód PP-, majd négy számjegy.</div>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="machine" class="form-label">Kedvenc gép</label>
+        <select id="machine" name="machine" class="form-select" required>
+          <option value="">Válassz!</option>
+          <option>Űrkapitány</option>
+          <option>Banánugró</option>
+          <option>Neon Rali</option>
+          <option>Labi 8</option>
+          <option>Holdfény</option>
+        </select>
+        <div class="invalid-feedback">Válassz egy gépet.</div>
+      </div>
+
+      <!-- A választógombokat az azonos name köti össze -->
+      <fieldset class="mb-3">
+        <legend class="fs-6">Kategória</legend>
+        <div class="form-check">
+          <input type="radio" id="junior" name="category" value="junior" class="form-check-input" checked>
+          <label for="junior" class="form-check-label">Ifjúsági</label>
+        </div>
+        <div class="form-check">
+          <input type="radio" id="adult" name="category" value="adult" class="form-check-input">
+          <label for="adult" class="form-check-label">Felnőtt</label>
+        </div>
+      </fieldset>
+
+      <div class="mb-3">
+        <label for="message" class="form-label">Üzenet</label>
+        <textarea id="message" name="message" rows="3" class="form-control"></textarea>
+      </div>
+
+      <div class="form-check mb-3">
+        <input type="checkbox" id="rules" name="rules" class="form-check-input" required>
+        <label for="rules" class="form-check-label">Elfogadom a versenyszabályzatot</label>
+        <div class="invalid-feedback">A nevezéshez ez szükséges.</div>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Nevezek</button>
+      <button type="reset" class="btn btn-link">Törlés</button>
+    </form>
+
+    <!-- Ide kerül a köszönet -->
+    <div id="result" class="alert alert-success mt-3" role="status" hidden></div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- A 8. fejezet végállapota: modulok, osztály -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dobogó – Pixelpince</title>
+  <link rel="icon" href="images/logo.png">
+  <!-- A Bootstrap stíluslapja; az integrity a fájl ujjlenyomata -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- Csak a belépési pontot kötjük be, a többit az import hozza -->
+  <script src="main.js" type="module"></script>
+</head>
+<body>
+  <main class="container py-4">
+    <h1>Dobogó</h1>
+    <!-- A name attribútumokat olvassa ki a FormData -->
+    <form id="record-form" class="row g-2 mb-3">
+      <div class="col-sm"><input name="name" class="form-control" placeholder="Név" aria-label="Név"></div>
+      <div class="col-sm"><input name="machine" class="form-control" placeholder="Gép" aria-label="Gép"></div>
+      <div class="col-sm"><input name="score" type="number" class="form-control" placeholder="Pont" aria-label="Pont"></div>
+      <div class="col-auto"><button type="submit" class="btn btn-primary">Felvesz</button></div>
+    </form>
+    <!-- role="status": a képernyőolvasó is felolvassa, ha változik -->
+    <p id="message" role="status"></p>
+    <ol id="top"></ol>
+  </main>
+</body>
+</html>

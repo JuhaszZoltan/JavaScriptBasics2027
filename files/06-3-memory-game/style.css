@@ -1,0 +1,27 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.board button {
+  height: 120px;
+  padding: 0;
+  overflow: hidden;
+  background-color: #2b2d42;
+  border: 0;
+  border-radius: 12px;
+}
+
+.board img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  visibility: hidden;
+}
+
+.board .open img {
+  visibility: visible;
+}

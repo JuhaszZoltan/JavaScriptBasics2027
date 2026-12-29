@@ -1,0 +1,7 @@
+[
+  { "day": "Hétfő", "dishes": ["zöldborsóleves", "rakott krumpli"], "vegetarian": false },
+  { "day": "Kedd", "dishes": ["gyümölcsleves", "túrós csusza"], "vegetarian": true },
+  { "day": "Szerda", "dishes": ["húsleves", "ami a hétfőiből maradt"], "vegetarian": false },
+  { "day": "Csütörtök", "dishes": ["karalábéleves", "lencsefasírt"], "vegetarian": true },
+  { "day": "Péntek", "dishes": ["halászlé", "palacsinta"], "vegetarian": false }
+]

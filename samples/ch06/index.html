@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- A 6. fejezet végállapota: események, törlés, mentés -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rekordtábla – Pixelpince</title>
+  <link rel="icon" href="images/logo.png">
+  <!-- A Bootstrap stíluslapja; az integrity a fájl ujjlenyomata -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- A program az oldal beolvasása után indul -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container py-4">
+    <h1>Rekordtábla</h1>
+
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <label for="search" class="form-label">Keresés név szerint</label>
+        <input type="search" id="search" class="form-control">
+      </div>
+      <div class="col-md-6">
+        <label for="machine" class="form-label">Gép</label>
+        <select id="machine" class="form-select">
+          <!-- A többi gépet a program teszi hozzá -->
+          <option value="">Mindegyik</option>
+        </select>
+      </div>
+    </div>
+
+    <table class="table table-striped align-middle">
+      <thead>
+        <tr>
+          <th>Név</th>
+          <th>Gép</th>
+          <th class="text-end">Pont</th>
+          <th></th>
+        </tr>
+      </thead>
+      <!-- Üres: a sorokat a program rajzolja -->
+      <tbody id="records"></tbody>
+    </table>
+    <p id="summary" class="text-body-secondary"></p>
+  </main>
+</body>
+</html>
